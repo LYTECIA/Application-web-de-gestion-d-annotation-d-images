@@ -1,0 +1,76 @@
+
+    body {
+      margin: 0; padding: 0;
+      font-family: Arial, sans-serif;
+      background:linear-gradient(135deg, #f8e6f1,#f5e3f4e3);
+
+    }
+    /* Barre fixe */
+    .fixed-header {
+      position: fixed; top: 0; left: 0; width: 100%;
+      background:linear-gradient(135deg, #a629b9, #f61297); color: rgb(0, 0, 0);
+      z-index: 1000;
+    }
+    .fixed-header .inner {
+      max-width: 1200px; margin: 0 auto;
+      padding: 20px; display: flex;
+      flex-wrap: wrap; align-items: center;
+      justify-content: space-between;
+    }
+    .fixed-header h1 { margin: 0; font-size: 1.5em; }
+    .fixed-header p { margin: 5px 0 0; font-size: 1em; }
+    .fixed-header .actions a {
+      text-decoration: none; color: white;
+      font-weight: bold; background: rgb(206,42,184);
+      padding: 8px 14px; border-radius: 4px;
+      margin-left: 10px;
+    }
+    .fixed-header .actions a:hover { opacity: 0.8; }
+    .fixed-header .actions .icon { margin-right: 6px; }
+
+    /* Spacer pour compenser la barre fixe */
+    .spacer { height: 100px; }
+
+    /* Conteneur principal centré */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* Titres de section */
+    h2 { margin-top: 40px; color: #444; }
+
+    /* Carousel */
+    .carousel {
+      display: flex; overflow-x: auto;
+      gap: 20px; padding: 10px 0 30px;
+    }
+    .carousel::-webkit-scrollbar { height: 8px; }
+    .carousel::-webkit-scrollbar-thumb {
+      background: #aaa; border-radius: 4px;
+    }
+
+    /* Cartes d’image */
+    .image-card {
+      flex: 0 0 250px;           /* largeur fixe à 250px */
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      text-align: center;
+      overflow: hidden;
+    }
+    .image-card img {
+      width: 100%;               /* occupe la largeur de la carte */
+      height: auto;
+      display: block;
+    }
+    .image-card p {
+      padding: 10px; font-size: 14px; color: #333;
+    }
+    .image-card small {
+      display: block; padding: 0 0 10px; color: #666;
+    }
+
+    /* Message “aucune image” */
+    .no-image {
+      text-align: center; padding: 60px;
+      font-size: 18px; color: #999;
+    }
+  

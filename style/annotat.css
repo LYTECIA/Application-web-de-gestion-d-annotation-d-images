@@ -1,0 +1,23 @@
+
+#canvas-container { position: relative; display: inline-block; }
+#canvas-container img { max-width:100%; height:auto; cursor: crosshair; }
+.annotation-box {
+  position: absolute;
+  border: 2px solid red;
+  background-color: rgba(255,0,0,0.2);
+  box-sizing: border-box;
+}
+.annotation-text {
+  background-color: rgba(255,255,255,0.8);
+  font-size:12px; padding:2px;
+}
+#add-form { display:none; }
+#form-container {
+  position:absolute; display:none;
+  background:white; border:1px solid #ccc; padding:10px;
+}
+.delete-form { display:inline; margin:0; padding:0; }
+.delete-btn {
+  background:none; border:none; cursor:pointer;
+  font-size:14px; line-height:1;
+}

@@ -1,0 +1,23 @@
+
+body { text-align:center; font-family:Arial; background:#f0f0f0; margin:20px; }
+h1 { margin-bottom:10px; }
+p.description { margin-bottom:20px; font-size:1.1em; }
+#canvas-container { position:relative; display:inline-block;
+                    background:#fff; border:1px solid #ccc; }
+#canvas-container img { display:block; max-width:100%; height:auto; }
+.annotation-box {
+  position:absolute;
+  border:2px dashed red;
+  box-sizing:border-box;
+}
+.annotation-text {
+  position:absolute;
+  top:50%; left:50%;
+  transform:translate(-50%,-50%);
+  background:rgba(0,0,0,0.6); color:#fff;
+  padding:2px 6px; border-radius:3px;
+  white-space:nowrap;
+}
+a.back { display:inline-block; margin-top:20px; text-decoration:none;
+         color:#333; font-weight:bold; }
+a.back:hover { text-decoration:underline; }

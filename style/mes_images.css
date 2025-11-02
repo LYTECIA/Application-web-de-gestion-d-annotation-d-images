@@ -1,0 +1,128 @@
+
+    body {
+      margin: 0; padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #f8e6f1,#f5e3f4e3);
+    }
+    /* Barre fixe */
+    .fixed-header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: linear-gradient(135deg, #a629b9, #f61297);
+       color: rgb(0, 0, 0);
+      z-index: 1000;
+    }
+    .fixed-header .inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .fixed-header h1 {
+      margin: 0;
+      font-size: 1.5em;
+    }
+    .fixed-header p {
+      margin: 5px 0 0;
+      font-size: 1em;
+    }
+    .fixed-header .actions {
+      margin-top: 10px;
+    }
+    .fixed-header .actions a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      background: rgb(206,42,184);
+      padding: 8px 14px;
+      border-radius: 4px;
+      margin-left: 10px;
+      display: inline-block;
+    }
+    .fixed-header .actions a:hover {
+      opacity: 0.8;
+    }
+    .fixed-header .icon {
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    /* Espace sous la barre fixe */
+    .spacer { height: 100px; }
+
+    /* Filtre et tri */
+    form.filtre {
+      text-align: center;
+      margin: 20px 0;
+    }
+    form.filtre select,
+    form.filtre button {
+      font-size: 16px;
+      padding: 8px 12px;
+      margin-left: 5px;
+    }
+
+    /* Galerie */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      padding: 20px;
+    }
+    .image-card {
+      flex: 0 0 250px; /* largeur fixe */
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0,0,0,.1);
+      text-align: center;
+      overflow: hidden;
+    }
+    .image-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: pointer;
+    }
+    .image-card p {
+      padding: 10px;
+      font-size: 14px;
+      color: #333;
+    }
+    .image-card small {
+      display: block;
+      color: #999;
+      margin-bottom: 8px;
+    }
+    .image-card form,
+    .image-card a.annot {
+      display: block;
+      margin: 5px 0;
+    }
+    .image-card button {
+      cursor: pointer;
+      border: none;
+      background: none;
+      font-size: 14px;
+      color: rgb(247, 11, 157);
+    }
+    .no-image {
+      text-align: center;
+      color: #999;
+      padding: 50px;
+    }
+    a.retour {
+      text-align: center;
+      display: block;
+      margin: 20px auto;
+      font-weight: bold;
+      color: #c300ff;
+      text-decoration: none;
+    }
+    a.retour:hover {
+      text-decoration: underline;
+    }
+  

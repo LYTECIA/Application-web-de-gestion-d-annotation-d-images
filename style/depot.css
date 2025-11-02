@@ -1,0 +1,162 @@
+/* connexion.css */
+
+/* Reset basique */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Plein écran */
+  html, body {
+    height: 100%;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  /* Fond dégradé */
+  body {
+    background: linear-gradient(135deg, #a629b9, #f61297);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  
+  /* Conteneur flex pour centrer horizontalement la carte */
+  .login-hero {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 40px; /* espace au-dessus de la carte */
+    position: relative;
+  }
+  
+  /* Pseudo-boîte en arrière-plan pour l’effet “carte flottante” */
+  .login-hero::before {
+    content: "";
+    position: absolute;
+    top: 20px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 40px);
+    max-width: 460px;
+    height: calc(100% + 20px);
+    background:#a629b9;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    z-index: -1;
+  }
+  
+  /* Carte blanche principale */
+  .login-card {
+    max-width: 450px;
+    width: 100%;
+    background:linear-gradient(135deg, #f8e6f1,#ffdbfde3);;
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.2);
+    padding: 30px 20px 40px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  
+  /* Titre */
+  .login-card h1 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: #333;
+  }
+  
+  /* Groupe label + champ */
+  .login-group {
+    margin-bottom: 25px;
+    text-align: left;
+  }
+  
+  /* Label stylé */
+  .login-group label {
+    display: block;
+    font-size: 0.85rem;
+    color: #7c05b0;
+    margin-bottom: 5px;
+  }
+  
+  /* Inputs, textarea, select “underline only” */
+  .login-group input,
+  .login-group textarea,
+  .login-group select {
+    width: 100%;
+    padding: 8px 0;
+    font-size: 1rem;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    transition: border-color .2s;
+    background: transparent;
+    resize: none;
+  }
+  
+  .login-group input:focus,
+  .login-group textarea:focus,
+  .login-group select:focus {
+    outline: none;
+    border-bottom-color: #7c05b0;
+  }
+  
+  
+  
+  /* Bouton principal arrondi */
+  .login-btn {
+    width: 100%;
+    padding: 12px 0;
+    background: #ff268b;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background .2s;
+    margin-bottom: 20px;
+  }
+  
+  .login-btn:hover {
+    background: #ff268b;
+  }
+  
+  /* Liens bas de carte */
+  .login-footer {
+    font-size: 0.9rem;
+    color: #555;
+  }
+  
+  .login-footer a {
+    color: #ff268b;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .login-footer a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Erreurs / messages */
+  .login-errors {
+    background: #fdecea;
+    color: #ff268b;
+    border: 1px solid #e6b0aa;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: left;
+    font-size: 0.9rem;
+  }
+  
+  .login-errors ul {
+    list-style: disc inside;
+  }
+  
+  .login-errors li {
+    margin-bottom: 5px;
+  }
+  
